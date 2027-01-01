@@ -1,0 +1,24 @@
+# Data and everything made from it
+data/raw/*
+data/processed/*
+seeds/*
+!**/.gitkeep
+*.xlsx
+*.csv
+*.hyper
+*.twb
+*.twbx
+*.twbr
+
+# Passwords and local settings
+profiles.yml
+.env
+.user.yml
+.vscode/
+
+# Files written by dbt, Python and Jupyter
+target/
+logs/
+dbt_packages/
+.ipynb_checkpoints/
+__pycache__/

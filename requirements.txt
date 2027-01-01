@@ -1,0 +1,11 @@
+sqlalchemy
+psycopg2-binary
+pandas
+numpy
+scipy
+openpyxl
+matplotlib
+seaborn
+scikit-learn
+jupyter
+dbt-postgres

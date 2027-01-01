@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: "{{ target.schema }}"
+    tables:
+      - name: annotation_raw
+      - name: expression_raw
+      - name: foldchange_raw
+      - name: mutant_b_downregulated_raw
+      - name: mutant_b_upregulated_raw
+      - name: mutant_a_downregulated_raw
+      - name: mutant_a_upregulated_raw
+      - name: wt_downregulated_raw
+      - name: wt_upregulated_raw
+      - name: annotation_core_raw
